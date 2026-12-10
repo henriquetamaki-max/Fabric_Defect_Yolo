@@ -1,0 +1,29 @@
+# Ambiente e segredos
+.venv/
+Env/
+ENV/
+env/
+.env
+*.log
+
+# Dados e artefatos de treino (grandes; baixar do Roboflow)
+Dataset/
+Dataset_resplit/
+datasets/
+runs/
+*.pt
+*.onnx
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+
+# Material do curso (nao redistribuir)
+Docs/*.pdf
+
+# Editor / SO
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
